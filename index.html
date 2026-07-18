@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TempConverter · Modern</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="card" role="main" aria-label="Temperature converter">
+        <!-- Header -->
+        <div class="header">
+            <span class="header-icon" aria-hidden="true">🌡️</span>
+            <h1>TempConverter</h1>
+            <span class="badge">v2 · modern</span>
+        </div>
+
+        <!-- Input area -->
+        <div class="input-row">
+            <div class="input-group">
+                <label for="tempInput">Temperature</label>
+                <input type="number" id="tempInput" placeholder="e.g. 25" step="any" autofocus />
+            </div>
+            <div class="unit-group">
+                <label for="unitSelect">Original unit</label>
+                <select id="unitSelect" class="unit-select">
+                    <option value="C">°C · Celsius</option>
+                    <option value="F">°F · Fahrenheit</option>
+                    <option value="K">K · Kelvin</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Convert button -->
+        <button class="convert-btn" id="convertBtn">
+            <span>Convert</span>
+            <span aria-hidden="true">→</span>
+        </button>
+
+        <!-- Results -->
+        <div class="results" id="resultsContainer" role="region" aria-live="polite" aria-atomic="true">
+            <!-- dynamic content inserted here -->
+        </div>
+    </div>
+
+    <!-- External JavaScript (defer ensures it runs after DOM loads) -->
+    <script src="script.js" defer></script>
+</body>
+</html>
